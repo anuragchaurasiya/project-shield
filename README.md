@@ -4,15 +4,19 @@
 ![Status](https://img.shields.io/badge/status-planning-blue) ![Platform](https://img.shields.io/badge/platform-Android-green) ![Focus](https://img.shields.io/badge/focus-privacy%20%26%20security-purple)
 
 ## Overview
+
 Project SHIELD is a proposed Android application and backend that helps a device owner review permitted security events, receive understandable alerts, and follow safe recovery steps if a phone is missing. It is an educational prototype, not a guaranteed phone-recovery or law-enforcement tool.
 
 ## Problem Statement
+
 When a phone is misplaced or stolen, the owner may not know the last location voluntarily shared by the device, whether a relevant security event was reported, or which safe next steps to take. SHIELD explores a single, privacy-conscious dashboard for registered owners.
 
 ## Aim
+
 To design and demonstrate a consent-based mobile security support system combining owner/device registration, optional permitted status reporting, advisory event analysis, notifications, and recovery guidance.
 
 ## Objectives
+
 - Secure owner registration, sign-in, and session handling.
 - Register and manage only devices the signed-in user owns or is authorized to manage.
 - Explain optional permissions and allow refusal or revocation.
@@ -23,6 +27,7 @@ To design and demonstrate a consent-based mobile security support system combini
 - Document authorization, privacy controls, testing, and limitations.
 
 ## How It Works
+
 1. Owner creates an account and signs in.
 2. Owner registers an authorized device.
 3. The app explains optional permissions; the owner may accept, decline, or revoke them.
@@ -34,6 +39,7 @@ To design and demonstrate a consent-based mobile security support system combini
 9. The app presents safe recovery guidance, including official device-finding tools, account security, carrier contact, and appropriate local authorities.
 
 ## Main Modules
+
 | Module | Responsibility |
 |---|---|
 | Authentication | Owner registration, login, logout, session handling |
@@ -48,6 +54,7 @@ To design and demonstrate a consent-based mobile security support system combini
 | Audit & Admin Monitoring | Record minimal security actions and service health without exposing private data |
 
 ## Proposed Technology
+
 | Layer | Candidate technology | Purpose |
 |---|---|---|
 | Android app | Kotlin + Android SDK | Mobile UI and supported device features |
@@ -61,6 +68,7 @@ To design and demonstrate a consent-based mobile security support system combini
 **Architecture decision:** choose Firebase or Spring Boot for the first implementation; they are alternative backend approaches. Start with tested rules before attempting ML. Do not claim AI functionality until a model has actually been implemented and evaluated.
 
 ## Repository Structure
+
 ```
 project-shield/
 ├── README.md
@@ -72,6 +80,7 @@ project-shield/
 │   ├── PRIVACY_AND_SECURITY.md
 │   ├── API_OVERVIEW.md
 │   ├── TEST_PLAN.md
+│   ├── TESTING_AND_SCREENSHOTS.md
 │   ├── ROADMAP.md
 │   ├── FLOWCHART.md
 │   └── USER_GUIDE.md
@@ -83,6 +92,7 @@ project-shield/
 ```
 
 ## Privacy & Responsible Use
+
 - No covert tracking or monitoring.
 - Use only on devices the user owns or is explicitly authorized to manage.
 - Location sharing must be opt-in, visible, purpose-limited, and easy to stop.
@@ -92,29 +102,41 @@ project-shield/
 - Never commit passwords, API keys, signing keys, service-account files, or personal location histories.
 
 ## Limitations
+
 Android background execution and permissions vary by OS version and manufacturer. A device may be offline, powered off, damaged, or unable to provide a fresh update. Always show when data was last updated; never imply stale data is live. The app cannot guarantee theft detection, remote control, or recovery. Use official provider recovery services for supported device-finding actions.
 
 ## Flowchart
+
 See [docs/FLOWCHART.md](docs/FLOWCHART.md) for the application workflow, system architecture flowchart, and key decision rules. GitHub renders the Mermaid diagrams directly.
 
 ## How to Work on This Project
+
 See [docs/USER_GUIDE.md](docs/USER_GUIDE.md) for the complete step-by-step user journey, student team development phases, suggested demo sequence, and feature completion checklist.
 
+## Testing & screenshot evidence
+
+The Android app and backend are not implemented yet. [Testing & Screenshot Evidence](docs/TESTING_AND_SCREENSHOTS.md) contains proposed acceptance tests and the evidence checklist. These are planned tests, not passed test results. Add application screenshots only after a working prototype exists; current diagrams are design documentation.
+
 ## Development Roadmap
+
 See [docs/ROADMAP.md](docs/ROADMAP.md). The first milestone is authentication, device registration, consent controls, and an owner dashboard. Event analysis and optional location follow after security tests.
 
 ## Documentation
+
 - [Project Proposal](docs/PROJECT_PROPOSAL.md)
 - [System Architecture](docs/SYSTEM_ARCHITECTURE.md)
 - [Privacy & Security](docs/PRIVACY_AND_SECURITY.md)
 - [Proposed API](docs/API_OVERVIEW.md)
 - [Test Plan](docs/TEST_PLAN.md)
+- [Testing & Screenshot Evidence](docs/TESTING_AND_SCREENSHOTS.md)
 - [Development Roadmap](docs/ROADMAP.md)
 - [Project Flowcharts](docs/FLOWCHART.md)
 - [How to Work on the Project](docs/USER_GUIDE.md)
 
 ## Project Status
+
 **Planning / documentation baseline.** Update this section as features are implemented and tested. Documentation does not mean the application or backend is already working.
 
 ## Disclaimer
+
 Educational project only. Not a forensic product, law-enforcement tool, or guaranteed recovery service. Follow applicable laws and platform policies.
